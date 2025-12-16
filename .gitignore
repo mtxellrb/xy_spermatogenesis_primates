@@ -1,0 +1,10 @@
+# General file names to ignore
+.DS_Store
+__pycache__
+.gwf
+
+# Specific directories
+scripts/lm_res/
+preproc_counts/notebooks/cache/
+mapping/notebooks/cache/
+data/README.md
